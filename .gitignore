@@ -1,0 +1,51 @@
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+
+# Virtual Environments
+.venv/
+.venv311/
+venv/
+ENV/
+env/
+
+# Dataset folders (too large for GitHub)
+dataset/
+organized_dataset/
+preprocessed_dataset/
+Sapienza University Mobile Palmprint Database(SMPD)/
+
+# Model files (too large)
+models/*.h5
+models/*.keras
+
+# Results and generated files
+results/
+*.pkl
+*.png
+*.jpg
+*.jpeg
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Documents
+*.docx
+~$*.docx
+*.pdf
+
+# Keep structure
+!models/.gitkeep
+!results/.gitkeep
+!preprocessed_dataset/.gitkeep

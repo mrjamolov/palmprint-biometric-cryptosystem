@@ -1,0 +1,10 @@
+tensorflow
+numpy
+opencv-python
+tqdm
+scikit-learn
+matplotlib
+seaborn
+pandas
+scipy
+cryptography
